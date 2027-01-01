@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>LIMA HUB | Painel do Empreendedor</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="app">
+  <aside class="sidebar">
+    <div class="brand"><span class="mark">L</span><div><b>LIMA HUB</b><small>Painel do Empreendedor</small></div></div>
+    <nav id="nav">
+      <button class="active" data-page="dashboard">▦ <span>Dashboard</span></button>
+      <button data-page="business">▣ <span>Meu negócio</span></button>
+      <button data-page="services">✂ <span>Serviços</span></button>
+      <button data-page="products">▤ <span>Produtos</span></button>
+      <button data-page="professionals">♙ <span>Profissionais</span></button>
+      <button data-page="appointments">▦ <span>Agendamentos</span></button>
+      <button data-page="clients">♧ <span>Clientes</span></button>
+      <button data-page="finance">＄ <span>Financeiro</span></button>
+      <button data-page="settings">⚙ <span>Configurações</span></button>
+    </nav>
+    <div class="side-bottom">Versão inicial · Demonstração</div>
+  </aside>
+  <main class="main">
+    <header><div><small>ESPAÇO DA EMPRESA</small><b id="businessNameTop">Minha Barbearia</b></div><div class="user"><span class="avatar">👤</span><div><b>Proprietário</b><small>Administrador da empresa</small></div></div></header>
+    <section id="content"></section>
+    <footer>LIMA HUB · Uma plataforma. Vários negócios. Uma gestão inteligente.</footer>
+  </main>
+</div>
+<div class="modal-backdrop" id="modalBackdrop">
+  <form class="modal" id="itemForm">
+    <div class="modal-head"><h2 id="modalTitle">Adicionar</h2><button type="button" class="x" id="closeModal">×</button></div>
+    <div id="formFields"></div>
+    <button class="primary" type="submit">Salvar</button>
+  </form>
+</div>
+<script src="app.js"></script>
+</body></html>
