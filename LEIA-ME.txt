@@ -1,0 +1,15 @@
+LIMA HUB — PACOTE FINAL
+
+Arquivos incluídos:
+- index.html
+- style.css
+- app.js
+
+Como substituir no seu projeto / GitHub:
+1. Extraia o ZIP.
+2. Substitua os arquivos index.html, style.css e app.js na raiz do repositório.
+3. Faça commit e aguarde o deploy na Vercel.
+
+Acesso restrito do desenvolvedor:
+- Na tela inicial, clique 5 vezes no rodapé discreto para abrir o login do proprietário.
+- Apenas a conta vinculada ao UID cecbc4bd-4457-4d9d-8526-3e09305fdeec entra no painel owner.
