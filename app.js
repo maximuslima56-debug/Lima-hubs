@@ -6,7 +6,7 @@ const onlyDigits=s=>String(s||'').replace(/\D+/g,'');
 
 const SUPABASE_URL='https://kiwerhmorqisetbjthqx.supabase.co';
 const SUPABASE_KEY='sb_publishable_zJ5WjlD_V1Zfyj795CcS-g_H896CqLL';
-const OWNER_UID='cecbc4bd-4457-4d9d-8526-3e09305fdeec'; // Troque pelo UID do novo owner no Supabase Auth
+const OWNER_UID='e09b631e-8bbf-4138-b08a-4de4ab95a793';
 const sb=window.supabase?.createClient(SUPABASE_URL,SUPABASE_KEY)||null;
 
 let state={
